@@ -1,0 +1,79 @@
+{
+  "paper": "FinForesight: A Diagnostic Backtesting Benchmark for Deep Research Systems in Financial Forecasting",
+  "paper_version": "arXiv:2611.01621v1",
+  "paper_url": "https://arxiv.org/abs/2611.01621",
+  "images": [
+    {
+      "file": "figure-2-framework.png",
+      "alt": "论文Figure 2：任务构建、时间受控预测与预测归因三个阶段",
+      "sha256": "39c8c2b609b75483f30f5d78fa162b98ab66e022e7913da81035aa54a5f7df3b",
+      "source": "https://arxiv.org/pdf/2611.01621v1#page=4",
+      "method": "original PDF crop rendered at 360 dpi; no redrawing",
+      "display_width": 680
+    },
+    {
+      "file": "figure-1-temporal.png",
+      "alt": "论文Figure 1：模型知识截止日、评测运行日与T1、T2、T3三个区间",
+      "sha256": "03edbe4e9f26529ebf097f635a6645ee1c73fa9ff15478b0b3180af3d17fcb85",
+      "source": "https://arxiv.org/html/2611.01621v1/Teaser.png",
+      "method": "unchanged original PNG",
+      "display_width": 680
+    },
+    {
+      "file": "zh-history-gap.png",
+      "alt": "中文重绘：27组T1与T2历史评分比较",
+      "sha256": "49adff56a86a30bd3f713840a84d97199f8aba14e2fa7eeb4c81cd8327aff43d",
+      "source": "https://arxiv.org/html/2611.01621v1#S4.T2",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    },
+    {
+      "file": "zh-live-gap.png",
+      "alt": "中文重绘：不同检索控制下回测与实时评分的差距",
+      "sha256": "b12b52feebc6b764d10d86ca1739534113244bf58c27e9c7ed7768c6d3cf52c0",
+      "source": "https://arxiv.org/html/2611.01621v1#S4.T3",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    },
+    {
+      "file": "zh-model-harness.png",
+      "alt": "中文重绘：六个共同模型在三种研究流程中的综合预测分",
+      "sha256": "751dfb5dcd20401f903c8383f349c172c249622ba90b9bdcd7736502e57288b3",
+      "source": "https://arxiv.org/html/2611.01621v1#S4.T1",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    },
+    {
+      "file": "zh-claude-capabilities.png",
+      "alt": "中文重绘：Claude Sonnet 4.5的能力诊断与综合预测成绩",
+      "sha256": "cb5edf07d2e0c870dc994f8b576174e6c72b7104046f2029aa9f96bfc930cbe8",
+      "source": "https://arxiv.org/html/2611.01621v1#S4.T1",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    },
+    {
+      "file": "zh-market-scores.png",
+      "alt": "中文重绘：六个模型在三个市场的综合预测评分",
+      "sha256": "112eb80ece0b9efbdb709bc3ef50bd1e2593ad1f57c89adf3c07fde64c974b74",
+      "source": "https://arxiv.org/html/2611.01621v1#A2.T7",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    },
+    {
+      "file": "zh-robustness.png",
+      "alt": "中文重绘：提示词改写与数值扰动引发的预测变化率",
+      "sha256": "61e338654c75a66b8cdfe8a48515ce2b146950e0dabc7b1fd5eeb209fbd847e8",
+      "source": "https://arxiv.org/html/2611.01621v1#A2.T9",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    },
+    {
+      "file": "zh-retrieval-attribution.png",
+      "alt": "中文重绘：不同检索条件下的历史评分与实时评分",
+      "sha256": "c559921af821fe7c03d1fbeb555c4c3d3be6932ba09c75da986069c9f6c33acc",
+      "source": "https://arxiv.org/html/2611.01621v1#A2.T11",
+      "method": "independent Chinese visualization of original paper table data",
+      "display_width": 680
+    }
+  ]
+}
